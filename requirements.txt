@@ -1,0 +1,16 @@
+# Password Analyzer - Requirements
+#
+# This project uses ONLY the Python standard library:
+#   - tkinter   (GUI)
+#   - secrets   (cryptographically secure random generation)
+#   - re, math, string, dataclasses, typing (core logic)
+#
+# No third-party or paid packages/APIs are required.
+#
+# tkinter ships with most standard Python installations on Windows and macOS.
+# On some Linux distributions it must be installed separately, e.g.:
+#   Ubuntu/Debian:  sudo apt-get install python3-tk
+#   Fedora:         sudo dnf install python3-tkinter
+#
+# If you want to freeze this file for pip (optional, not required to run
+# the app), it is intentionally left with no entries below.
