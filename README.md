@@ -83,6 +83,49 @@ Password_Analyzer/
 │
 └── assets/                     # Reserved for icons/images (currently empty)
 ```
+---
+
+# 📸 Application Screenshots
+
+## 🏠 Main Dashboard
+
+![Dashboard](assets/gui.png)
+
+The main interface of the Password Analyzer desktop application.
+
+---
+
+## 🔐 Strong Password Analysis
+
+![Strong Password](assets/strong_password_analyze.png)
+
+Displays a detailed security analysis of a strong password including entropy, crack-time estimation, security checks, and recommendations.
+
+---
+
+## ❌ Weak Password Analysis
+
+![Weak Password](assets/weak_password_analyze.png)
+
+Detects weak passwords by identifying missing security requirements and provides recommendations to improve password strength.
+
+---
+
+## 🎲 Secure Password Generator
+
+![Password Generator](assets/generate_and_copy_password.png)
+
+Generate cryptographically secure passwords with customizable length and character types. Generated passwords can be copied directly to the clipboard.
+
+---
+
+## 🛡 Password Security Tips
+
+![Security Tips](assets/security_tips.png)
+
+Displays cybersecurity best practices for creating and maintaining secure passwords.
+
+---
 
 **Design principle:** `gui/` depends on `analyzer/` and `utils/`, but `analyzer/` and `utils/` never import anything from `gui/`. This one-way dependency keeps the password-analysis logic completely independent of the interface — it could be reused in a CLI tool, web app, or test suite without any changes.
 
